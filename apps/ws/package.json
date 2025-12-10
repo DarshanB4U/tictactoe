@@ -1,0 +1,12 @@
+{
+  "name": "ws",
+  "devDependencies": {
+    "@repo/typescript-config": "*"
+  },
+  "scripts": {},
+  "dependencies": {
+    "@repo/database": "*",
+    "@types/ws": "^8.18.1",
+    "ws": "*"
+  }
+}
